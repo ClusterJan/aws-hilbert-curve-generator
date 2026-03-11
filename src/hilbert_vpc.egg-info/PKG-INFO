@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: hilbert-vpc
+Version: 0.1.0
+Summary: Visualize VPC subnets with Hilbert curve
+Requires-Python: >=3.10
+Requires-Dist: boto3>=1.34.0
+Requires-Dist: boto3-stubs~=1.42.64
+Requires-Dist: Pillow>=10.0.0

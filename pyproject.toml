@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hilbert-vpc"
+version = "0.1.0"
+description = "Visualize VPC subnets with Hilbert curve"
+requires-python = ">=3.10"
+dependencies = [
+  "boto3>=1.34.0",
+  "boto3-stubs~=1.42.64",
+  "Pillow>=10.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
